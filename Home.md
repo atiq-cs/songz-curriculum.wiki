@@ -1,5 +1,5 @@
-Welcome to the songz-curriculum wiki!
-
+# garageScript CodeCamp
+garageScript CodeCamp related information is provided in this wiki.
 
 ## Curriculum Repositories
  1. [garageScript](https://github.com/garageScript/curriculum)
